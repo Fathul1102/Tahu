@@ -1,0 +1,939 @@
+/* ========================================================================
+   RESPONSIVE CSS - AUTO LAYOUT UNTUK SEMUA PERANGKAT
+   HP (320px-767px) | iPad/Tablet (768px-1023px) | Laptop/Desktop (1024px+)
+   ======================================================================== */
+
+/* RESET DAN FONT DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    font-size: 14px; /* Base size untuk HP */
+}
+
+.container {
+    width: 100%;
+    padding: 0 15px; /* Padding kecil untuk HP */
+    margin: 0 auto;
+}
+
+/* ========================================================================
+   TOMBOL RESPONSIF
+   ======================================================================== */
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px; /* Lebih kecil untuk HP */
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+    text-align: center;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #4CAF50;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #333;
+    border: 2px solid #ccc;
+}
+
+.btn-secondary:hover {
+    background-color: #f4f4f4;
+}
+
+.btn-konsultasi {
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 8px 16px; /* Lebih kecil untuk HP */
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border-radius: 25px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-konsultasi:hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(76, 175, 80, 0.3);
+}
+
+/* ========================================================================
+   HEADER RESPONSIF
+   ======================================================================== */
+
+.header {
+    background: #fff;
+    padding: 15px 0; /* Lebih tipis untuk HP */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8rem; /* Lebih kecil untuk HP */
+    font-weight: 700;
+    color: #333;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.nav-links {
+    list-style: none;
+    display: none; /* Sembunyikan menu di HP */
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Gap lebih kecil untuk HP */
+}
+
+.love-icon-container {
+    position: relative;
+    color: #555;
+    font-size: 1.2rem; /* Lebih kecil untuk HP */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.love-icon-container:hover {
+    color: #ff6347;
+}
+
+.love-count {
+    position: absolute;
+    top: -5px;
+    right: -8px;
+    background-color: #ff6347;
+    color: #fff;
+    border-radius: 50%;
+    padding: 2px 5px;
+    font-size: 0.6rem;
+    font-weight: 600;
+    min-width: 16px;
+    text-align: center;
+}
+
+/* ========================================================================
+   HERO NOTE (MARQUEE) RESPONSIF
+   ======================================================================== */
+
+.hero-note-container {
+    width: 100%;
+    overflow: hidden;
+    background-color: #f9f9f9;
+    padding: 8px 0; /* Lebih tipis untuk HP */
+    white-space: nowrap;
+    display: flex;
+    margin-top: 5px;
+}
+
+.hero-note {
+    font-size: 0.9rem; /* Lebih kecil untuk HP */
+    font-weight: 500;
+    color: #333;
+    animation: marquee 25s linear infinite; /* Lebih lambat untuk HP */
+    min-width: 100%;
+}
+
+@keyframes marquee {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+/* ========================================================================
+   SECTION HEADERS RESPONSIF
+   ======================================================================== */
+
+.section-header {
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    padding: 0 15px;
+}
+
+.section-header h2 {
+    font-size: 1.8rem; /* Lebih kecil untuk HP */
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.section-header p {
+    color: #777;
+    font-size: 0.9rem;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* ========================================================================
+   CTA SECTION RESPONSIF
+   ======================================================================== */
+
+.cta-section {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 50px 20px; /* Lebih tipis untuk HP */
+}
+
+.cta-section h2 {
+    font-size: 1.6rem; /* Lebih kecil untuk HP */
+    margin-bottom: 15px;
+}
+
+.cta-section p {
+    font-size: 1rem;
+    margin-bottom: 25px;
+}
+
+.cta-buttons {
+    display: flex;
+    flex-direction: column; /* Susun vertikal di HP */
+    align-items: center;
+    gap: 15px;
+}
+
+.cta-buttons .btn {
+    width: 100%;
+    max-width: 280px;
+    padding: 12px 25px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.cta-buttons .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.cta-buttons .btn-primary {
+    background-color: #4CAF50;
+    color: #fff;
+}
+
+.cta-buttons .btn-primary:hover {
+    background-color: #45a049;
+    box-shadow: 0 8px 15px rgba(76, 175, 80, 0.3);
+}
+
+.cta-buttons .btn-secondary {
+    background-color: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+.cta-buttons .btn-secondary:hover {
+    background-color: #fff;
+    color: #333;
+}
+
+/* ========================================================================
+   GAME CONTAINER RESPONSIF (SPIN WHEEL)
+   ======================================================================== */
+
+.game-container {
+    display: flex;
+    flex-direction: column; /* Susun vertikal di HP */
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    padding: 20px 15px;
+    margin: 0 auto;
+}
+
+.wheel-container {
+    position: relative;
+    width: 280px; /* Lebih kecil untuk HP */
+    height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.pointer-marker {
+    position: absolute;
+    top: -15px;
+    width: 35px; /* Lebih kecil untuk HP */
+    height: 50px;
+    z-index: 10;
+    clip-path: polygon(50% 100%, 0 0, 100% 0);
+    background-color: #34495e;
+    filter: drop-shadow(0px 3px 4px rgba(0,0,0,0.2));
+}
+
+.pointer-marker::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-bottom: 25px solid #e74c3c;
+}
+
+#spinWheel {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1), 0 0 0 8px white, 0 0 0 10px #cad3de;
+    transition: transform 5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.controls-container {
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+#result-display {
+    width: 100%;
+}
+
+#resultText {
+    font-size: 1.1rem;
+    color: #34495e;
+    min-height: 60px; /* Lebih kecil untuk HP */
+    line-height: 1.3;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+#spinButton {
+    background-color: #fff;
+    border: none;
+    border-radius: 15px;
+    padding: 12px 15px; /* Lebih kecil untuk HP */
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    width: 120px;
+}
+
+#spinButton:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+#spinButton:disabled {
+    background: #bdc3c7;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+#spinButton img {
+    width: 60px; /* Lebih kecil untuk HP */
+    height: auto;
+    margin-bottom: 5px;
+}
+
+#spinButton span {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #34495e;
+}
+
+.whatsapp-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px; /* Lebih kecil untuk HP */
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-btn:hover {
+    background-color: #1da851;
+    transform: translateY(-2px);
+}
+
+/* ========================================================================
+   MODAL RESPONSIF
+   ======================================================================== */
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    padding: 15px; /* Padding untuk HP */
+}
+
+.modal-content {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 350px; /* Lebih kecil untuk HP */
+    max-height: 90vh;
+    overflow-y: auto;
+    animation: fadeIn 0.3s ease-out;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding: 15px 20px;
+    margin-bottom: 0;
+}
+
+.modal-header h3 {
+    font-size: 1.3rem; /* Lebih kecil untuk HP */
+    font-weight: 700;
+    margin: 0;
+}
+
+.modal-close-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #999;
+    transition: color 0.3s ease;
+    padding: 5px;
+}
+
+.modal-close-btn:hover {
+    color: #333;
+}
+
+.modal-body {
+    padding: 20px;
+}
+
+/* Form styles */
+#order-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+#order-form input,
+#order-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+#order-form button[type="submit"] {
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: #333;
+    color: #fff;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#order-form button[type="submit"]:hover {
+    background-color: #555;
+}
+
+/* ========================================================================
+   FOOTER RESPONSIF
+   ======================================================================== */
+
+.footer {
+    background: #222;
+    color: #bbb;
+    padding: 40px 15px 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1fr; /* Single column untuk HP */
+    gap: 25px;
+    margin: 0 auto 30px;
+}
+
+.footer-column h3 {
+    color: #fff;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.footer-column p, .footer-column li {
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 8px;
+}
+
+.footer-column ul li:before {
+    content: "•";
+    color: #4CAF50;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+.footer-column .social-icons a {
+    color: #bbb;
+    font-size: 1.3rem;
+    margin-right: 12px;
+    transition: color 0.3s ease;
+}
+
+.footer-column .social-icons a:hover .fa-instagram {
+    color: #E1306C;
+}
+
+.footer-column .social-icons a:hover .fa-tiktok {
+    color: #000000;
+}
+
+.footer-column .social-icons a:hover .fa-whatsapp {
+    color: #25D366;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+    font-size: 0.8rem;
+}
+
+.footer-logo {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+/* ========================================================================
+   KEYFRAMES & ANIMATIONS
+   ======================================================================== */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes buttonAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========================================================================
+   TABLET (iPad) - 768px hingga 1023px
+   ======================================================================== */
+
+@media (min-width: 768px) {
+    body {
+        font-size: 16px;
+    }
+
+    .container {
+        padding: 0 30px;
+        max-width: 750px;
+    }
+
+    .logo {
+        font-size: 2.2rem;
+    }
+
+    .nav-links {
+        display: flex;
+    }
+
+    .nav-links li {
+        margin-right: 20px;
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        color: #555;
+        font-weight: 500;
+        transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+        color: #4CAF50;
+    }
+
+    .header-actions {
+        gap: 15px;
+    }
+
+    .btn-konsultasi {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    .hero-note {
+        font-size: 1rem;
+        animation: marquee 20s linear infinite;
+    }
+
+    .section-header h2 {
+        font-size: 2.2rem;
+    }
+
+    .section-header p {
+        font-size: 1rem;
+        max-width: 600px;
+    }
+
+    .cta-section {
+        padding: 60px 30px;
+    }
+
+    .cta-section h2 {
+        font-size: 1.9rem;
+    }
+
+    .cta-buttons {
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .cta-buttons .btn {
+        width: auto;
+        min-width: 200px;
+        padding: 14px 30px;
+        font-size: 1rem;
+    }
+
+    .game-container {
+        flex-direction: row;
+        gap: 50px;
+        padding: 30px;
+    }
+
+    .wheel-container {
+        width: 320px;
+        height: 320px;
+    }
+
+    .pointer-marker {
+        width: 40px;
+        height: 60px;
+        top: -16px;
+    }
+
+    .controls-container {
+        max-width: 350px;
+        gap: 20px;
+    }
+
+    #resultText {
+        font-size: 1.2rem;
+        min-height: 70px;
+    }
+
+    #spinButton {
+        width: 140px;
+        padding: 14px 18px;
+    }
+
+    #spinButton img {
+        width: 70px;
+    }
+
+    #spinButton span {
+        font-size: 1.3rem;
+    }
+
+    .modal-content {
+        max-width: 420px;
+    }
+
+    .modal-header h3 {
+        font-size: 1.4rem;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .footer {
+        padding: 50px 30px 20px;
+    }
+}
+
+/* ========================================================================
+   LAPTOP & DESKTOP - 1024px ke atas
+   ======================================================================== */
+
+@media (min-width: 1024px) {
+    body {
+        font-size: 18px;
+    }
+
+    .container {
+        padding: 0 40px;
+        max-width: 1100px;
+    }
+
+    .header {
+        padding: 20px 0;
+    }
+
+    .logo {
+        font-size: 2.5rem;
+    }
+
+    .nav-links li {
+        margin-right: 25px;
+    }
+
+    .header-actions {
+        gap: 20px;
+    }
+
+    .love-icon-container {
+        font-size: 1.5rem;
+    }
+
+    .btn-konsultasi {
+        padding: 12px 25px;
+        font-size: 1rem;
+    }
+
+    .hero-note-container {
+        padding: 10px 0;
+    }
+
+    .hero-note {
+        font-size: 1.1rem;
+    }
+
+    .section-header {
+        margin-left: 200px; /* Restore original positioning */
+    }
+
+    .section-header h2 {
+        font-size: 2.5rem;
+    }
+
+    .section-header p {
+        font-size: 1.1rem;
+        max-width: 800px;
+    }
+
+    .cta-section {
+        padding: 80px 40px;
+    }
+
+    .cta-section h2 {
+        font-size: 2.1rem;
+    }
+
+    .cta-section p {
+        font-size: 1.1rem;
+    }
+
+    .cta-buttons .btn {
+        padding: 15px 35px;
+        font-size: 1.1rem;
+    }
+
+    .game-container {
+        gap: 60px;
+        left: 170px; /* Restore original positioning */
+        max-width: 1000px;
+    }
+
+    .wheel-container {
+        width: 380px;
+        height: 380px;
+    }
+
+    .pointer-marker {
+        width: 45px;
+        height: 65px;
+        top: -18px;
+    }
+
+    .pointer-marker::after {
+        border-left: 20px solid transparent;
+        border-right: 20px solid transparent;
+        border-bottom: 30px solid #e74c3c;
+    }
+
+    .controls-container {
+        flex-basis: 400px;
+        max-width: none;
+    }
+
+    #resultText {
+        font-size: 1.3rem;
+        min-height: 80px;
+        margin-left: 0.1px;
+        margin-right: 10px;
+    }
+
+    #spinButton {
+        width: 150px;
+        padding: 15px 20px;
+        margin-top: 0.1px;
+        margin-left: 10px;
+        margin-right: 50px;
+    }
+
+    #spinButton img {
+        width: 80px;
+        margin-bottom: 8px;
+    }
+
+    #spinButton span {
+        font-size: 1.5rem;
+    }
+
+    .whatsapp-btn {
+        padding: 12px 25px;
+        font-size: 1rem;
+    }
+
+    .modal-content {
+        max-width: 450px;
+        padding: 25px;
+    }
+
+    .modal-header {
+        padding: 15px 25px;
+        margin-bottom: 20px;
+    }
+
+    .modal-header h3 {
+        font-size: 1.5rem;
+    }
+
+    .modal-close-btn {
+        font-size: 2rem;
+    }
+
+    .footer {
+        padding: 60px 40px 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        margin: 0 auto 40px;
+    }
+
+    .footer-column h3 {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+    }
+
+    .footer-column p, .footer-column li {
+        font-size: 0.9rem;
+        line-height: 1.8;
+    }
+
+    .footer-column .social-icons a {
+        font-size: 1.5rem;
+        margin-right: 15px;
+    }
+
+    .footer-logo {
+        font-size: 1.5rem;
+    }
+}
+
+/* ========================================================================
+   LARGE DESKTOP - 1440px ke atas
+   ======================================================================== */
+
+@media (min-width: 1440px) {
+    .container {
+        max-width: 1300px;
+    }
+
+    .game-container {
+        max-width: 1200px;
+    }
+
+    .section-header {
+        margin-left: 300px;
+    }
+}
